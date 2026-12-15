@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "hyperoot.workspace-scenes",
+  "name": "Workspace Scenes",
+  "version": "0.1.0",
+  "author": "HyperShell",
+  "license": "MIT",
+  "description": "Save and restore applications across workspaces.",
+  "kinds": ["service"],
+  "entryPoints": { "service": "Service.qml" }
+}
